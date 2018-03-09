@@ -1,6 +1,11 @@
+![Blockchain-In-A-Box](images/biab_icon.gif)
+
 **Synopsis**: Erects a self contained cloud development environment for Ethereum Solidity developers with a remote development desktop and a private blockchain network.
 
-![Subutai Blockchain-in-a-Box](images/biab_studio_balance.png)
+![Subutai Blockchain-in-a-Box](images/biab_voting_app.png)
+
+This is the [Hello World Voting Ethereum Dapp Tutorial](https://medium.com/@mvmurthy/full-stack-hello-world-voting-ethereum-dapp-tutorial-part-2-30b3d335aa1f) application running on a private blockchain.
+
 
 Is this for me?
 ---------------
@@ -43,6 +48,10 @@ Here's the bare MATE desktop. Developers use X2Go to get on the desktop containe
 Here's the desktop with Mist open showing an account on the private blockchain:
 
 ![Mist Desktop](images/biab_mist_account.png)
+
+Here's the desktop with Truffle on the private blockchain:
+
+![With Truffle](images/biab_truffle.png)
 
 
 I want it, how do I start?
