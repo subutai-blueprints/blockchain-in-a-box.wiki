@@ -48,6 +48,19 @@ Here's the desktop with Mist open showing an account on the private blockchain:
 I want it, how do I start?
 --------------------------
 
-* [Register onto the Subutai Bazaar](https://bazaar.subutai.io)
-* [Dapp Crew with Peers]()
-* [Installing the Blueprint]()
+[Register onto the Subutai Bazaar](https://bazaar.subutai.io). You could use existing free peers that are out there. We expose some but they're heavily used. You can create your own peers using cloud accounts or setup your own edge peers with friends and family. 
+
+Then you just need to install the blueprint. There are many ways to install a blueprint: i.e. into a new cloud environment, onto an existing cloud environment, onto a standalone virtual machine with the Subutai Vagrant Plugin. We'll cover the first option of creating a new environment.
+
+TODO: need screenshots
+
+* In the Bazaar, goto `Products->Application Blueprints`. 
+* Search for blockchain in the search box to the upper right hand side.
+* Select the **Blockchain-in-a-Box** blueprint.
+* Press the `Build` button in the upper right hand corner. 
+
+<!--
+PARENT_PATH: /Guides
+ORIGIN: github
+-->
+
