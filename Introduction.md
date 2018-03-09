@@ -47,7 +47,7 @@ Here's the desktop with Mist open showing an account on the private blockchain:
 
 ![Mist Desktop](images/biab_mist_account.png)
 
-Here's the desktop with Truffle and **LOTS** of private blockchain Ether:
+Here's the desktop with Truffle on the private blockchain:
 
 ![With Truffle](images/biab_truffle.png)
 
