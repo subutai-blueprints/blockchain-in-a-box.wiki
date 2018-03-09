@@ -45,5 +45,6 @@ Here's the desktop with Mist open showing an account on the private blockchain:
 I want it, how do I start?
 --------------------------
 
-* [Register onto the Subutai Bazaar]()
+* [Register onto the Subutai Bazaar](https://bazaar.subutai.io)
+* [Dapp Crew with Peers]()
 * [Installing the Blueprint]()
