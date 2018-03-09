@@ -23,12 +23,15 @@ What's in the box?
 
 The user can select multiple options when installing the blueprint to create their development cloud. There's always a development desktop container in the cloud environment. If the user choses to point the tools to one of the testnets they can do that as well. When selecting a private blockchain environment additional containers are created for the network of miners. The tools are then pointed to the private blockchain network. 
 
-The blueprint installs the following applications onto the desktop container:
+The blueprint installs the following applications onto a MATE + Debian Stretch desktop container:
 
+* Firefox
+* Geth Service
+* Ethereum
+* Ethereum Wallet
+* Mist
 * Microsoft Studio Code
 * Truffle
-* Mist
-* ...
 
 What's it look like?
 --------------------
