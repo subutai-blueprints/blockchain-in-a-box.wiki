@@ -1,6 +1,6 @@
 During installation of the blueprint, users will be prompted for application and environment configuration information. This document explains all the configuration parameters of the **Blockchain-in-a-Box** blueprint.
 
-[Wizard Configuration Screen](images/biab_wizard.png)
+![Wizard Configuration Screen](images/biab_wizard.png)
 
 ethereumPassword
 ----------------
