@@ -1,5 +1,7 @@
 **Synopsis**: Erects a self contained cloud development environment for Ethereum Solidity developers with a remote development desktop and a private blockchain network.
 
+![Subutai Blockchain-in-a-Box](images/biab_studio_balance.png)
+
 Is this for me?
 ---------------
 
