@@ -4,3 +4,8 @@ Mode
 ----
 
 The blueprint can be used in 2 modes ... testnet / private blockchain...
+
+<!--
+PARENT_PATH: /Guides
+ORIGIN: github
+-->
