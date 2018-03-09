@@ -8,7 +8,7 @@ This is the password for the primary account when running in private mode.
 ethereumNetworkId
 -----------------
 
-This is the value of the Ethereum Network id.  It should only be filled in if "private" network is selected.
+This is the value of the Ethereum Network id.  It should only be filled in if "private" network is selected.  Since a private blockchain is not publicly available the network ID is not that important.  Avoid single-digit ones and "42" but pick a random 5 digit number.
 
 ethereumNetwork
 ---------------
