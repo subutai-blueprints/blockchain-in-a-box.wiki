@@ -47,6 +47,10 @@ Here's the desktop with Mist open showing an account on the private blockchain:
 
 ![Mist Desktop](images/biab_mist_account.png)
 
+Here's the desktop with Truffle and **LOTS** of private blockchain Ether:
+
+![With Truffle](images/biab_truffle.png)
+
 
 I want it, how do I start?
 --------------------------
