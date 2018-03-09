@@ -35,6 +35,9 @@ Here's the bare MATE desktop. Developers use X2Go to get on the desktop containe
 
 ![Bare Desktop](images/biab_desktop.png)
 
+Here's the desktop with Mist open showing an account on the private blockchain:
+
+![Mist Desktop](images/biab_mist_account.png)
 
 
 I want it, how do I start?
