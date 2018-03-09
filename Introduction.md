@@ -31,7 +31,11 @@ The blueprint installs the following applications onto the desktop container:
 What's it look like?
 --------------------
 
-Screenshots here.
+Here's the bare MATE desktop. Developers use X2Go to get on the desktop container using Subutai Control Center:
+
+![Bare Desktop](images/biab_desktop.png)
+
+
 
 I want it, how do I start?
 --------------------------
