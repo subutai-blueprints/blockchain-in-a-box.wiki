@@ -1,6 +1,7 @@
 This blueprint erects a self contained cloud development environment for Ethereum Solidity developers with a remote desktop and a private blockchain network.
 
-**Is this for me?**
+Is this for me?
+---------------
 
 Well ask yourself, if you are a,
 
