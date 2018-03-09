@@ -18,8 +18,8 @@ If the answer is yes to any of these, then the Subutai Blockchain-in-a-Box Cloud
 
 Our infrastructure team developed this blueprint for our developers to write Solidity based Smart Contracts from anywhere in their own intact cloud based environment containing the best Solidity development tools and a ready go network of nodes.
 
-What's in the f**king box?
---------------------------
+What's in the box?
+------------------
 
 The user can select multiple options when installing the blueprint to create their development cloud. There's always a development desktop container in the cloud environment. If the user choses to point the tools to one of the testnets they can do that as well. When selecting a private blockchain environment additional containers are created for the network of miners. The tools are then pointed to the private blockchain network. 
 
