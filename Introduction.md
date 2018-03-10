@@ -68,7 +68,7 @@ TODO: need screenshots
 * Select the **Blockchain-in-a-Box** blueprint.
 * Press the `Build` button in the upper right hand corner. 
 
-During the installation you can set various parameters to impact how the environment and application is configured. See the [Wizard Configuration Parameters](Wizard-Configuration-Parameters) for more details on the configuration parameters during installation. 
+During the installation you can set various parameters to impact how the environment and application is configured. See the [Wizard Configuration Parameters](https://github.com/subutai-blueprints/blockchain-in-a-box/wiki/Wizard-Configuration-Parameters) for more details on the configuration parameters during installation. 
 
 <!--
 PARENT_PATH: /Guides
